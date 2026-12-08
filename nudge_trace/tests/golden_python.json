@@ -1,0 +1,1935 @@
+{
+ "severity": [
+  {
+   "conf": 0.866,
+   "weight": 0.85,
+   "prom": 0.928,
+   "score": 87,
+   "level": "HIGH"
+  },
+  {
+   "conf": 0.466,
+   "weight": 0.7,
+   "prom": 0.509,
+   "score": 57,
+   "level": "LOW"
+  },
+  {
+   "conf": 0.19,
+   "weight": 0.9,
+   "prom": 0.865,
+   "score": 61,
+   "level": "MEDIUM"
+  },
+  {
+   "conf": 0.63,
+   "weight": 0.85,
+   "prom": 0.852,
+   "score": 76,
+   "level": "HIGH"
+  },
+  {
+   "conf": 0.447,
+   "weight": 0.7,
+   "prom": 0.07,
+   "score": 47,
+   "level": "LOW"
+  },
+  {
+   "conf": 0.81,
+   "weight": 0.8,
+   "prom": 0.732,
+   "score": 79,
+   "level": "HIGH"
+  },
+  {
+   "conf": 0.595,
+   "weight": 0.7,
+   "prom": 0.375,
+   "score": 59,
+   "level": "LOW"
+  },
+  {
+   "conf": 0.654,
+   "weight": 0.85,
+   "prom": 0.639,
+   "score": 73,
+   "level": "MEDIUM"
+  },
+  {
+   "conf": 0.623,
+   "weight": 0.65,
+   "prom": 0.898,
+   "score": 69,
+   "level": "MEDIUM"
+  },
+  {
+   "conf": 0.06,
+   "weight": 0.7,
+   "prom": 0.128,
+   "score": 33,
+   "level": "LOW"
+  },
+  {
+   "conf": 0.6,
+   "weight": 0.75,
+   "prom": 0.834,
+   "score": 71,
+   "level": "MEDIUM"
+  },
+  {
+   "conf": 0.441,
+   "weight": 0.95,
+   "prom": 0.911,
+   "score": 74,
+   "level": "MEDIUM"
+  },
+  {
+   "conf": 0.234,
+   "weight": 0.8,
+   "prom": 0.253,
+   "score": 46,
+   "level": "LOW"
+  },
+  {
+   "conf": 0.662,
+   "weight": 0.7,
+   "prom": 0.449,
+   "score": 63,
+   "level": "MEDIUM"
+  },
+  {
+   "conf": 0.407,
+   "weight": 0.75,
+   "prom": 0.562,
+   "score": 58,
+   "level": "LOW"
+  },
+  {
+   "conf": 0.708,
+   "weight": 0.7,
+   "prom": 0.278,
+   "score": 62,
+   "level": "MEDIUM"
+  },
+  {
+   "conf": 0.513,
+   "weight": 0.75,
+   "prom": -0.064,
+   "score": 51,
+   "level": "LOW"
+  },
+  {
+   "conf": 0.766,
+   "weight": 0.9,
+   "prom": 0.38,
+   "score": 74,
+   "level": "MEDIUM"
+  },
+  {
+   "conf": 0.387,
+   "weight": 0.75,
+   "prom": 1.05,
+   "score": 65,
+   "level": "MEDIUM"
+  },
+  {
+   "conf": 0.001,
+   "weight": 0.95,
+   "prom": 0.152,
+   "score": 41,
+   "level": "LOW"
+  },
+  {
+   "conf": 0.47,
+   "weight": 0.7,
+   "prom": 1.076,
+   "score": 67,
+   "level": "MEDIUM"
+  },
+  {
+   "conf": 0.42,
+   "weight": 0.8,
+   "prom": 0.579,
+   "score": 60,
+   "level": "MEDIUM"
+  },
+  {
+   "conf": 0.779,
+   "weight": 0.75,
+   "prom": 0.224,
+   "score": 66,
+   "level": "MEDIUM"
+  },
+  {
+   "conf": 0.311,
+   "weight": 0.7,
+   "prom": -0.082,
+   "score": 40,
+   "level": "LOW"
+  },
+  {
+   "conf": 0.758,
+   "weight": 0.8,
+   "prom": 0.042,
+   "score": 63,
+   "level": "MEDIUM"
+  },
+  {
+   "conf": 0.707,
+   "weight": 0.75,
+   "prom": -0.087,
+   "score": 58,
+   "level": "LOW"
+  },
+  {
+   "conf": 0.797,
+   "weight": 0.85,
+   "prom": 0.113,
+   "score": 68,
+   "level": "MEDIUM"
+  },
+  {
+   "conf": 0.188,
+   "weight": 0.8,
+   "prom": 0.511,
+   "score": 50,
+   "level": "LOW"
+  },
+  {
+   "conf": 0.77,
+   "weight": 0.55,
+   "prom": 0.403,
+   "score": 61,
+   "level": "MEDIUM"
+  },
+  {
+   "conf": 0.117,
+   "weight": 0.8,
+   "prom": 0.405,
+   "score": 45,
+   "level": "LOW"
+  },
+  {
+   "conf": 0.0,
+   "weight": 0.75,
+   "prom": 0.937,
+   "score": 49,
+   "level": "LOW"
+  },
+  {
+   "conf": 0.593,
+   "weight": 0.7,
+   "prom": 1.097,
+   "score": 72,
+   "level": "MEDIUM"
+  },
+  {
+   "conf": 0.211,
+   "weight": 0.7,
+   "prom": 0.373,
+   "score": 44,
+   "level": "LOW"
+  },
+  {
+   "conf": 0.642,
+   "weight": 0.9,
+   "prom": 0.02,
+   "score": 62,
+   "level": "MEDIUM"
+  },
+  {
+   "conf": 0.213,
+   "weight": 0.65,
+   "prom": 0.21,
+   "score": 39,
+   "level": "LOW"
+  },
+  {
+   "conf": 0.61,
+   "weight": 0.7,
+   "prom": 0.896,
+   "score": 70,
+   "level": "MEDIUM"
+  },
+  {
+   "conf": 0.073,
+   "weight": 0.8,
+   "prom": 0.008,
+   "score": 35,
+   "level": "LOW"
+  },
+  {
+   "conf": 0.637,
+   "weight": 0.9,
+   "prom": -0.081,
+   "score": 61,
+   "level": "MEDIUM"
+  },
+  {
+   "conf": 0.372,
+   "weight": 0.95,
+   "prom": 0.444,
+   "score": 62,
+   "level": "MEDIUM"
+  },
+  {
+   "conf": 0.484,
+   "weight": 0.9,
+   "prom": 0.589,
+   "score": 67,
+   "level": "MEDIUM"
+  },
+  {
+   "conf": 0.183,
+   "weight": 0.8,
+   "prom": 0.085,
+   "score": 41,
+   "level": "LOW"
+  },
+  {
+   "conf": 0.818,
+   "weight": 0.75,
+   "prom": 0.199,
+   "score": 67,
+   "level": "MEDIUM"
+  },
+  {
+   "conf": 0.158,
+   "weight": 0.75,
+   "prom": 0.655,
+   "score": 49,
+   "level": "LOW"
+  },
+  {
+   "conf": 0.197,
+   "weight": 0.8,
+   "prom": 1.04,
+   "score": 60,
+   "level": "MEDIUM"
+  },
+  {
+   "conf": 0.604,
+   "weight": 0.85,
+   "prom": 0.406,
+   "score": 66,
+   "level": "MEDIUM"
+  },
+  {
+   "conf": 0.109,
+   "weight": 0.7,
+   "prom": 0.515,
+   "score": 43,
+   "level": "LOW"
+  },
+  {
+   "conf": 0.238,
+   "weight": 0.75,
+   "prom": 0.745,
+   "score": 54,
+   "level": "LOW"
+  },
+  {
+   "conf": 0.421,
+   "weight": 0.75,
+   "prom": 0.986,
+   "score": 67,
+   "level": "MEDIUM"
+  },
+  {
+   "conf": 0.293,
+   "weight": 0.85,
+   "prom": 0.111,
+   "score": 48,
+   "level": "LOW"
+  },
+  {
+   "conf": 0.977,
+   "weight": 0.55,
+   "prom": 0.052,
+   "score": 62,
+   "level": "MEDIUM"
+  },
+  {
+   "conf": 0.559,
+   "weight": 0.85,
+   "prom": 0.923,
+   "score": 75,
+   "level": "HIGH"
+  },
+  {
+   "conf": 0.074,
+   "weight": 0.9,
+   "prom": 0.155,
+   "score": 42,
+   "level": "LOW"
+  },
+  {
+   "conf": 0.749,
+   "weight": 0.75,
+   "prom": -0.017,
+   "score": 60,
+   "level": "MEDIUM"
+  },
+  {
+   "conf": 0.446,
+   "weight": 0.8,
+   "prom": -0.027,
+   "score": 50,
+   "level": "LOW"
+  },
+  {
+   "conf": 0.282,
+   "weight": 0.65,
+   "prom": 0.537,
+   "score": 48,
+   "level": "LOW"
+  },
+  {
+   "conf": 0.092,
+   "weight": 0.65,
+   "prom": 0.066,
+   "score": 31,
+   "level": "LOW"
+  },
+  {
+   "conf": 0.98,
+   "weight": 0.85,
+   "prom": 0.688,
+   "score": 87,
+   "level": "HIGH"
+  },
+  {
+   "conf": 0.522,
+   "weight": 0.55,
+   "prom": 1.036,
+   "score": 63,
+   "level": "MEDIUM"
+  },
+  {
+   "conf": 0.035,
+   "weight": 0.9,
+   "prom": -0.079,
+   "score": 37,
+   "level": "LOW"
+  },
+  {
+   "conf": 0.701,
+   "weight": 0.95,
+   "prom": 1.055,
+   "score": 86,
+   "level": "HIGH"
+  }
+ ],
+ "risk": [
+  {
+   "findings": [],
+   "pct": 0,
+   "level": "LOW"
+  },
+  {
+   "findings": [
+    {
+     "pattern": "fake_scarcity",
+     "score": 91
+    },
+    {
+     "pattern": "fake_scarcity",
+     "score": 69
+    },
+    {
+     "pattern": "sneaking",
+     "score": 47
+    },
+    {
+     "pattern": "fake_scarcity",
+     "score": 39
+    },
+    {
+     "pattern": "drip_pricing",
+     "score": 99
+    },
+    {
+     "pattern": "sneaking",
+     "score": 35
+    },
+    {
+     "pattern": "fake_social_proof",
+     "score": 73
+    },
+    {
+     "pattern": "sneaking",
+     "score": 40
+    },
+    {
+     "pattern": "drip_pricing",
+     "score": 39
+    }
+   ],
+   "pct": 94,
+   "level": "HIGH"
+  },
+  {
+   "findings": [
+    {
+     "pattern": "fake_urgency",
+     "score": 93
+    },
+    {
+     "pattern": "fake_urgency",
+     "score": 78
+    },
+    {
+     "pattern": "preselection",
+     "score": 31
+    },
+    {
+     "pattern": "fake_scarcity",
+     "score": 40
+    },
+    {
+     "pattern": "fake_scarcity",
+     "score": 44
+    },
+    {
+     "pattern": "misdirection",
+     "score": 83
+    }
+   ],
+   "pct": 87,
+   "level": "HIGH"
+  },
+  {
+   "findings": [
+    {
+     "pattern": "preselection",
+     "score": 88
+    },
+    {
+     "pattern": "drip_pricing",
+     "score": 89
+    },
+    {
+     "pattern": "fake_scarcity",
+     "score": 96
+    },
+    {
+     "pattern": "fake_urgency",
+     "score": 69
+    },
+    {
+     "pattern": "fake_scarcity",
+     "score": 91
+    }
+   ],
+   "pct": 96,
+   "level": "HIGH"
+  },
+  {
+   "findings": [],
+   "pct": 0,
+   "level": "LOW"
+  },
+  {
+   "findings": [
+    {
+     "pattern": "fake_scarcity",
+     "score": 93
+    },
+    {
+     "pattern": "drip_pricing",
+     "score": 62
+    },
+    {
+     "pattern": "fake_urgency",
+     "score": 77
+    }
+   ],
+   "pct": 90,
+   "level": "HIGH"
+  },
+  {
+   "findings": [
+    {
+     "pattern": "fake_social_proof",
+     "score": 55
+    },
+    {
+     "pattern": "fake_social_proof",
+     "score": 73
+    },
+    {
+     "pattern": "drip_pricing",
+     "score": 93
+    },
+    {
+     "pattern": "confirmshaming",
+     "score": 71
+    }
+   ],
+   "pct": 88,
+   "level": "HIGH"
+  },
+  {
+   "findings": [
+    {
+     "pattern": "misdirection",
+     "score": 55
+    },
+    {
+     "pattern": "preselection",
+     "score": 55
+    },
+    {
+     "pattern": "confirmshaming",
+     "score": 79
+    },
+    {
+     "pattern": "confirmshaming",
+     "score": 70
+    },
+    {
+     "pattern": "confirmshaming",
+     "score": 47
+    },
+    {
+     "pattern": "fake_social_proof",
+     "score": 93
+    }
+   ],
+   "pct": 88,
+   "level": "HIGH"
+  },
+  {
+   "findings": [
+    {
+     "pattern": "fake_urgency",
+     "score": 38
+    },
+    {
+     "pattern": "misdirection",
+     "score": 51
+    },
+    {
+     "pattern": "fake_scarcity",
+     "score": 87
+    },
+    {
+     "pattern": "drip_pricing",
+     "score": 65
+    },
+    {
+     "pattern": "confirmshaming",
+     "score": 82
+    }
+   ],
+   "pct": 83,
+   "level": "HIGH"
+  },
+  {
+   "findings": [
+    {
+     "pattern": "drip_pricing",
+     "score": 70
+    },
+    {
+     "pattern": "drip_pricing",
+     "score": 71
+    },
+    {
+     "pattern": "fake_scarcity",
+     "score": 34
+    },
+    {
+     "pattern": "misdirection",
+     "score": 35
+    },
+    {
+     "pattern": "misdirection",
+     "score": 75
+    },
+    {
+     "pattern": "misdirection",
+     "score": 32
+    }
+   ],
+   "pct": 71,
+   "level": "MEDIUM"
+  },
+  {
+   "findings": [
+    {
+     "pattern": "preselection",
+     "score": 88
+    },
+    {
+     "pattern": "confirmshaming",
+     "score": 33
+    }
+   ],
+   "pct": 79,
+   "level": "HIGH"
+  },
+  {
+   "findings": [
+    {
+     "pattern": "confirmshaming",
+     "score": 48
+    },
+    {
+     "pattern": "fake_urgency",
+     "score": 44
+    },
+    {
+     "pattern": "drip_pricing",
+     "score": 43
+    },
+    {
+     "pattern": "sneaking",
+     "score": 39
+    }
+   ],
+   "pct": 50,
+   "level": "LOW"
+  },
+  {
+   "findings": [
+    {
+     "pattern": "confirmshaming",
+     "score": 90
+    },
+    {
+     "pattern": "misdirection",
+     "score": 52
+    },
+    {
+     "pattern": "fake_urgency",
+     "score": 90
+    }
+   ],
+   "pct": 88,
+   "level": "HIGH"
+  },
+  {
+   "findings": [
+    {
+     "pattern": "fake_urgency",
+     "score": 52
+    },
+    {
+     "pattern": "confirmshaming",
+     "score": 64
+    },
+    {
+     "pattern": "sneaking",
+     "score": 99
+    },
+    {
+     "pattern": "fake_social_proof",
+     "score": 80
+    },
+    {
+     "pattern": "confirmshaming",
+     "score": 41
+    },
+    {
+     "pattern": "preselection",
+     "score": 79
+    },
+    {
+     "pattern": "fake_social_proof",
+     "score": 87
+    },
+    {
+     "pattern": "drip_pricing",
+     "score": 55
+    }
+   ],
+   "pct": 98,
+   "level": "HIGH"
+  },
+  {
+   "findings": [],
+   "pct": 0,
+   "level": "LOW"
+  },
+  {
+   "findings": [
+    {
+     "pattern": "sneaking",
+     "score": 89
+    },
+    {
+     "pattern": "sneaking",
+     "score": 56
+    },
+    {
+     "pattern": "fake_scarcity",
+     "score": 45
+    },
+    {
+     "pattern": "confirmshaming",
+     "score": 61
+    },
+    {
+     "pattern": "preselection",
+     "score": 41
+    },
+    {
+     "pattern": "misdirection",
+     "score": 98
+    }
+   ],
+   "pct": 92,
+   "level": "HIGH"
+  },
+  {
+   "findings": [
+    {
+     "pattern": "misdirection",
+     "score": 32
+    },
+    {
+     "pattern": "sneaking",
+     "score": 94
+    },
+    {
+     "pattern": "fake_scarcity",
+     "score": 34
+    },
+    {
+     "pattern": "drip_pricing",
+     "score": 73
+    },
+    {
+     "pattern": "preselection",
+     "score": 65
+    }
+   ],
+   "pct": 85,
+   "level": "HIGH"
+  },
+  {
+   "findings": [
+    {
+     "pattern": "fake_urgency",
+     "score": 57
+    },
+    {
+     "pattern": "fake_scarcity",
+     "score": 84
+    },
+    {
+     "pattern": "fake_urgency",
+     "score": 52
+    },
+    {
+     "pattern": "sneaking",
+     "score": 47
+    },
+    {
+     "pattern": "drip_pricing",
+     "score": 49
+    },
+    {
+     "pattern": "drip_pricing",
+     "score": 93
+    },
+    {
+     "pattern": "fake_scarcity",
+     "score": 58
+    }
+   ],
+   "pct": 87,
+   "level": "HIGH"
+  },
+  {
+   "findings": [
+    {
+     "pattern": "misdirection",
+     "score": 51
+    },
+    {
+     "pattern": "misdirection",
+     "score": 69
+    },
+    {
+     "pattern": "preselection",
+     "score": 56
+    },
+    {
+     "pattern": "misdirection",
+     "score": 48
+    },
+    {
+     "pattern": "misdirection",
+     "score": 93
+    },
+    {
+     "pattern": "confirmshaming",
+     "score": 82
+    },
+    {
+     "pattern": "fake_scarcity",
+     "score": 94
+    }
+   ],
+   "pct": 92,
+   "level": "HIGH"
+  },
+  {
+   "findings": [],
+   "pct": 0,
+   "level": "LOW"
+  },
+  {
+   "findings": [
+    {
+     "pattern": "preselection",
+     "score": 33
+    },
+    {
+     "pattern": "fake_urgency",
+     "score": 96
+    },
+    {
+     "pattern": "preselection",
+     "score": 99
+    },
+    {
+     "pattern": "fake_scarcity",
+     "score": 92
+    },
+    {
+     "pattern": "fake_scarcity",
+     "score": 51
+    },
+    {
+     "pattern": "fake_scarcity",
+     "score": 98
+    },
+    {
+     "pattern": "drip_pricing",
+     "score": 82
+    },
+    {
+     "pattern": "preselection",
+     "score": 64
+    },
+    {
+     "pattern": "confirmshaming",
+     "score": 90
+    }
+   ],
+   "pct": 100,
+   "level": "HIGH"
+  },
+  {
+   "findings": [
+    {
+     "pattern": "fake_social_proof",
+     "score": 73
+    },
+    {
+     "pattern": "preselection",
+     "score": 90
+    },
+    {
+     "pattern": "sneaking",
+     "score": 43
+    },
+    {
+     "pattern": "confirmshaming",
+     "score": 83
+    },
+    {
+     "pattern": "fake_urgency",
+     "score": 63
+    },
+    {
+     "pattern": "fake_social_proof",
+     "score": 32
+    },
+    {
+     "pattern": "fake_urgency",
+     "score": 54
+    }
+   ],
+   "pct": 88,
+   "level": "HIGH"
+  },
+  {
+   "findings": [
+    {
+     "pattern": "confirmshaming",
+     "score": 31
+    },
+    {
+     "pattern": "misdirection",
+     "score": 71
+    }
+   ],
+   "pct": 65,
+   "level": "MEDIUM"
+  },
+  {
+   "findings": [
+    {
+     "pattern": "confirmshaming",
+     "score": 93
+    },
+    {
+     "pattern": "fake_scarcity",
+     "score": 93
+    },
+    {
+     "pattern": "fake_scarcity",
+     "score": 95
+    },
+    {
+     "pattern": "misdirection",
+     "score": 55
+    },
+    {
+     "pattern": "preselection",
+     "score": 32
+    }
+   ],
+   "pct": 90,
+   "level": "HIGH"
+  },
+  {
+   "findings": [
+    {
+     "pattern": "preselection",
+     "score": 97
+    },
+    {
+     "pattern": "fake_social_proof",
+     "score": 98
+    },
+    {
+     "pattern": "confirmshaming",
+     "score": 98
+    },
+    {
+     "pattern": "confirmshaming",
+     "score": 97
+    },
+    {
+     "pattern": "confirmshaming",
+     "score": 99
+    },
+    {
+     "pattern": "fake_social_proof",
+     "score": 59
+    }
+   ],
+   "pct": 100,
+   "level": "HIGH"
+  },
+  {
+   "findings": [
+    {
+     "pattern": "fake_social_proof",
+     "score": 70
+    },
+    {
+     "pattern": "sneaking",
+     "score": 54
+    },
+    {
+     "pattern": "confirmshaming",
+     "score": 54
+    },
+    {
+     "pattern": "fake_scarcity",
+     "score": 47
+    },
+    {
+     "pattern": "confirmshaming",
+     "score": 46
+    }
+   ],
+   "pct": 68,
+   "level": "MEDIUM"
+  },
+  {
+   "findings": [
+    {
+     "pattern": "misdirection",
+     "score": 79
+    }
+   ],
+   "pct": 80,
+   "level": "HIGH"
+  },
+  {
+   "findings": [
+    {
+     "pattern": "preselection",
+     "score": 83
+    }
+   ],
+   "pct": 84,
+   "level": "HIGH"
+  },
+  {
+   "findings": [
+    {
+     "pattern": "fake_social_proof",
+     "score": 55
+    },
+    {
+     "pattern": "preselection",
+     "score": 32
+    },
+    {
+     "pattern": "fake_scarcity",
+     "score": 55
+    },
+    {
+     "pattern": "sneaking",
+     "score": 76
+    },
+    {
+     "pattern": "fake_scarcity",
+     "score": 94
+    },
+    {
+     "pattern": "sneaking",
+     "score": 94
+    },
+    {
+     "pattern": "confirmshaming",
+     "score": 39
+    },
+    {
+     "pattern": "drip_pricing",
+     "score": 43
+    }
+   ],
+   "pct": 92,
+   "level": "HIGH"
+  },
+  {
+   "findings": [],
+   "pct": 0,
+   "level": "LOW"
+  },
+  {
+   "findings": [],
+   "pct": 0,
+   "level": "LOW"
+  },
+  {
+   "findings": [
+    {
+     "pattern": "drip_pricing",
+     "score": 48
+    },
+    {
+     "pattern": "confirmshaming",
+     "score": 53
+    },
+    {
+     "pattern": "fake_scarcity",
+     "score": 56
+    },
+    {
+     "pattern": "fake_social_proof",
+     "score": 50
+    },
+    {
+     "pattern": "misdirection",
+     "score": 42
+    },
+    {
+     "pattern": "fake_urgency",
+     "score": 47
+    },
+    {
+     "pattern": "drip_pricing",
+     "score": 39
+    },
+    {
+     "pattern": "fake_scarcity",
+     "score": 71
+    }
+   ],
+   "pct": 71,
+   "level": "MEDIUM"
+  },
+  {
+   "findings": [
+    {
+     "pattern": "drip_pricing",
+     "score": 84
+    },
+    {
+     "pattern": "sneaking",
+     "score": 85
+    },
+    {
+     "pattern": "confirmshaming",
+     "score": 77
+    },
+    {
+     "pattern": "fake_urgency",
+     "score": 35
+    },
+    {
+     "pattern": "confirmshaming",
+     "score": 53
+    },
+    {
+     "pattern": "preselection",
+     "score": 88
+    }
+   ],
+   "pct": 89,
+   "level": "HIGH"
+  },
+  {
+   "findings": [
+    {
+     "pattern": "sneaking",
+     "score": 81
+    },
+    {
+     "pattern": "confirmshaming",
+     "score": 51
+    },
+    {
+     "pattern": "fake_scarcity",
+     "score": 95
+    },
+    {
+     "pattern": "fake_urgency",
+     "score": 71
+    },
+    {
+     "pattern": "fake_scarcity",
+     "score": 81
+    }
+   ],
+   "pct": 91,
+   "level": "HIGH"
+  },
+  {
+   "findings": [
+    {
+     "pattern": "confirmshaming",
+     "score": 94
+    },
+    {
+     "pattern": "sneaking",
+     "score": 63
+    },
+    {
+     "pattern": "misdirection",
+     "score": 44
+    },
+    {
+     "pattern": "fake_social_proof",
+     "score": 81
+    },
+    {
+     "pattern": "fake_social_proof",
+     "score": 72
+    },
+    {
+     "pattern": "sneaking",
+     "score": 85
+    },
+    {
+     "pattern": "fake_social_proof",
+     "score": 81
+    },
+    {
+     "pattern": "confirmshaming",
+     "score": 53
+    },
+    {
+     "pattern": "fake_scarcity",
+     "score": 73
+    }
+   ],
+   "pct": 95,
+   "level": "HIGH"
+  },
+  {
+   "findings": [
+    {
+     "pattern": "drip_pricing",
+     "score": 42
+    },
+    {
+     "pattern": "fake_urgency",
+     "score": 75
+    },
+    {
+     "pattern": "fake_urgency",
+     "score": 59
+    },
+    {
+     "pattern": "misdirection",
+     "score": 68
+    }
+   ],
+   "pct": 72,
+   "level": "MEDIUM"
+  },
+  {
+   "findings": [
+    {
+     "pattern": "confirmshaming",
+     "score": 81
+    },
+    {
+     "pattern": "fake_social_proof",
+     "score": 98
+    },
+    {
+     "pattern": "fake_scarcity",
+     "score": 79
+    },
+    {
+     "pattern": "drip_pricing",
+     "score": 57
+    },
+    {
+     "pattern": "fake_scarcity",
+     "score": 80
+    }
+   ],
+   "pct": 94,
+   "level": "HIGH"
+  },
+  {
+   "findings": [
+    {
+     "pattern": "fake_urgency",
+     "score": 44
+    },
+    {
+     "pattern": "fake_scarcity",
+     "score": 60
+    },
+    {
+     "pattern": "misdirection",
+     "score": 86
+    },
+    {
+     "pattern": "preselection",
+     "score": 94
+    },
+    {
+     "pattern": "fake_urgency",
+     "score": 55
+    },
+    {
+     "pattern": "preselection",
+     "score": 31
+    },
+    {
+     "pattern": "fake_scarcity",
+     "score": 63
+    },
+    {
+     "pattern": "misdirection",
+     "score": 65
+    },
+    {
+     "pattern": "sneaking",
+     "score": 100
+    }
+   ],
+   "pct": 98,
+   "level": "HIGH"
+  },
+  {
+   "findings": [
+    {
+     "pattern": "preselection",
+     "score": 96
+    },
+    {
+     "pattern": "fake_scarcity",
+     "score": 86
+    },
+    {
+     "pattern": "fake_scarcity",
+     "score": 100
+    },
+    {
+     "pattern": "fake_urgency",
+     "score": 79
+    },
+    {
+     "pattern": "fake_social_proof",
+     "score": 79
+    },
+    {
+     "pattern": "drip_pricing",
+     "score": 51
+    },
+    {
+     "pattern": "drip_pricing",
+     "score": 99
+    },
+    {
+     "pattern": "fake_urgency",
+     "score": 84
+    }
+   ],
+   "pct": 100,
+   "level": "HIGH"
+  },
+  {
+   "findings": [
+    {
+     "pattern": "preselection",
+     "score": 66
+    },
+    {
+     "pattern": "preselection",
+     "score": 69
+    },
+    {
+     "pattern": "sneaking",
+     "score": 97
+    },
+    {
+     "pattern": "misdirection",
+     "score": 91
+    },
+    {
+     "pattern": "misdirection",
+     "score": 66
+    },
+    {
+     "pattern": "misdirection",
+     "score": 33
+    },
+    {
+     "pattern": "fake_urgency",
+     "score": 61
+    }
+   ],
+   "pct": 93,
+   "level": "HIGH"
+  },
+  {
+   "findings": [
+    {
+     "pattern": "fake_urgency",
+     "score": 50
+    },
+    {
+     "pattern": "preselection",
+     "score": 79
+    },
+    {
+     "pattern": "fake_urgency",
+     "score": 70
+    },
+    {
+     "pattern": "preselection",
+     "score": 36
+    },
+    {
+     "pattern": "sneaking",
+     "score": 39
+    },
+    {
+     "pattern": "confirmshaming",
+     "score": 84
+    },
+    {
+     "pattern": "drip_pricing",
+     "score": 62
+    },
+    {
+     "pattern": "confirmshaming",
+     "score": 35
+    },
+    {
+     "pattern": "fake_scarcity",
+     "score": 89
+    }
+   ],
+   "pct": 90,
+   "level": "HIGH"
+  },
+  {
+   "findings": [
+    {
+     "pattern": "confirmshaming",
+     "score": 44
+    },
+    {
+     "pattern": "fake_urgency",
+     "score": 83
+    }
+   ],
+   "pct": 77,
+   "level": "HIGH"
+  },
+  {
+   "findings": [
+    {
+     "pattern": "fake_scarcity",
+     "score": 56
+    },
+    {
+     "pattern": "fake_urgency",
+     "score": 75
+    },
+    {
+     "pattern": "fake_social_proof",
+     "score": 45
+    },
+    {
+     "pattern": "sneaking",
+     "score": 86
+    },
+    {
+     "pattern": "fake_social_proof",
+     "score": 83
+    },
+    {
+     "pattern": "drip_pricing",
+     "score": 63
+    },
+    {
+     "pattern": "preselection",
+     "score": 76
+    }
+   ],
+   "pct": 88,
+   "level": "HIGH"
+  },
+  {
+   "findings": [
+    {
+     "pattern": "fake_social_proof",
+     "score": 67
+    },
+    {
+     "pattern": "fake_social_proof",
+     "score": 60
+    },
+    {
+     "pattern": "drip_pricing",
+     "score": 44
+    },
+    {
+     "pattern": "misdirection",
+     "score": 94
+    },
+    {
+     "pattern": "sneaking",
+     "score": 65
+    },
+    {
+     "pattern": "misdirection",
+     "score": 54
+    },
+    {
+     "pattern": "misdirection",
+     "score": 60
+    },
+    {
+     "pattern": "confirmshaming",
+     "score": 61
+    }
+   ],
+   "pct": 89,
+   "level": "HIGH"
+  },
+  {
+   "findings": [
+    {
+     "pattern": "confirmshaming",
+     "score": 35
+    },
+    {
+     "pattern": "fake_urgency",
+     "score": 31
+    },
+    {
+     "pattern": "misdirection",
+     "score": 63
+    },
+    {
+     "pattern": "preselection",
+     "score": 33
+    },
+    {
+     "pattern": "fake_urgency",
+     "score": 43
+    },
+    {
+     "pattern": "confirmshaming",
+     "score": 99
+    },
+    {
+     "pattern": "misdirection",
+     "score": 39
+    },
+    {
+     "pattern": "fake_scarcity",
+     "score": 50
+    }
+   ],
+   "pct": 88,
+   "level": "HIGH"
+  },
+  {
+   "findings": [
+    {
+     "pattern": "confirmshaming",
+     "score": 77
+    },
+    {
+     "pattern": "drip_pricing",
+     "score": 91
+    },
+    {
+     "pattern": "sneaking",
+     "score": 56
+    },
+    {
+     "pattern": "sneaking",
+     "score": 73
+    },
+    {
+     "pattern": "drip_pricing",
+     "score": 47
+    },
+    {
+     "pattern": "fake_scarcity",
+     "score": 45
+    },
+    {
+     "pattern": "drip_pricing",
+     "score": 57
+    },
+    {
+     "pattern": "drip_pricing",
+     "score": 84
+    }
+   ],
+   "pct": 89,
+   "level": "HIGH"
+  },
+  {
+   "findings": [
+    {
+     "pattern": "preselection",
+     "score": 49
+    },
+    {
+     "pattern": "sneaking",
+     "score": 49
+    },
+    {
+     "pattern": "sneaking",
+     "score": 67
+    },
+    {
+     "pattern": "fake_social_proof",
+     "score": 84
+    }
+   ],
+   "pct": 78,
+   "level": "HIGH"
+  },
+  {
+   "findings": [
+    {
+     "pattern": "fake_scarcity",
+     "score": 89
+    },
+    {
+     "pattern": "sneaking",
+     "score": 40
+    },
+    {
+     "pattern": "fake_scarcity",
+     "score": 85
+    },
+    {
+     "pattern": "drip_pricing",
+     "score": 89
+    },
+    {
+     "pattern": "misdirection",
+     "score": 31
+    }
+   ],
+   "pct": 84,
+   "level": "HIGH"
+  },
+  {
+   "findings": [
+    {
+     "pattern": "misdirection",
+     "score": 57
+    }
+   ],
+   "pct": 58,
+   "level": "LOW"
+  },
+  {
+   "findings": [
+    {
+     "pattern": "fake_scarcity",
+     "score": 68
+    },
+    {
+     "pattern": "drip_pricing",
+     "score": 71
+    },
+    {
+     "pattern": "misdirection",
+     "score": 48
+    },
+    {
+     "pattern": "confirmshaming",
+     "score": 75
+    },
+    {
+     "pattern": "sneaking",
+     "score": 76
+    },
+    {
+     "pattern": "fake_scarcity",
+     "score": 71
+    },
+    {
+     "pattern": "drip_pricing",
+     "score": 65
+    },
+    {
+     "pattern": "drip_pricing",
+     "score": 97
+    },
+    {
+     "pattern": "misdirection",
+     "score": 88
+    }
+   ],
+   "pct": 96,
+   "level": "HIGH"
+  },
+  {
+   "findings": [
+    {
+     "pattern": "confirmshaming",
+     "score": 81
+    },
+    {
+     "pattern": "confirmshaming",
+     "score": 40
+    },
+    {
+     "pattern": "sneaking",
+     "score": 76
+    },
+    {
+     "pattern": "fake_urgency",
+     "score": 76
+    },
+    {
+     "pattern": "preselection",
+     "score": 79
+    }
+   ],
+   "pct": 81,
+   "level": "HIGH"
+  },
+  {
+   "findings": [
+    {
+     "pattern": "sneaking",
+     "score": 79
+    },
+    {
+     "pattern": "fake_social_proof",
+     "score": 52
+    },
+    {
+     "pattern": "fake_social_proof",
+     "score": 41
+    }
+   ],
+   "pct": 72,
+   "level": "MEDIUM"
+  },
+  {
+   "findings": [
+    {
+     "pattern": "misdirection",
+     "score": 32
+    },
+    {
+     "pattern": "confirmshaming",
+     "score": 96
+    },
+    {
+     "pattern": "fake_urgency",
+     "score": 99
+    },
+    {
+     "pattern": "fake_social_proof",
+     "score": 67
+    },
+    {
+     "pattern": "fake_urgency",
+     "score": 84
+    },
+    {
+     "pattern": "fake_scarcity",
+     "score": 99
+    },
+    {
+     "pattern": "misdirection",
+     "score": 99
+    }
+   ],
+   "pct": 100,
+   "level": "HIGH"
+  },
+  {
+   "findings": [
+    {
+     "pattern": "sneaking",
+     "score": 40
+    }
+   ],
+   "pct": 41,
+   "level": "LOW"
+  },
+  {
+   "findings": [
+    {
+     "pattern": "fake_scarcity",
+     "score": 70
+    },
+    {
+     "pattern": "fake_scarcity",
+     "score": 33
+    },
+    {
+     "pattern": "fake_social_proof",
+     "score": 42
+    },
+    {
+     "pattern": "preselection",
+     "score": 61
+    }
+   ],
+   "pct": 66,
+   "level": "MEDIUM"
+  },
+  {
+   "findings": [
+    {
+     "pattern": "drip_pricing",
+     "score": 96
+    },
+    {
+     "pattern": "sneaking",
+     "score": 88
+    },
+    {
+     "pattern": "preselection",
+     "score": 74
+    }
+   ],
+   "pct": 95,
+   "level": "HIGH"
+  },
+  {
+   "findings": [
+    {
+     "pattern": "sneaking",
+     "score": 47
+    },
+    {
+     "pattern": "drip_pricing",
+     "score": 92
+    },
+    {
+     "pattern": "fake_scarcity",
+     "score": 35
+    },
+    {
+     "pattern": "preselection",
+     "score": 74
+    },
+    {
+     "pattern": "fake_urgency",
+     "score": 78
+    }
+   ],
+   "pct": 86,
+   "level": "HIGH"
+  },
+  {
+   "findings": [
+    {
+     "pattern": "drip_pricing",
+     "score": 99
+    }
+   ],
+   "pct": 100,
+   "level": "HIGH"
+  },
+  {
+   "findings": [],
+   "pct": 0,
+   "level": "LOW"
+  },
+  {
+   "findings": [
+    {
+     "pattern": "sneaking",
+     "score": 31
+    },
+    {
+     "pattern": "fake_scarcity",
+     "score": 83
+    },
+    {
+     "pattern": "preselection",
+     "score": 48
+    },
+    {
+     "pattern": "confirmshaming",
+     "score": 50
+    },
+    {
+     "pattern": "preselection",
+     "score": 51
+    },
+    {
+     "pattern": "sneaking",
+     "score": 56
+    },
+    {
+     "pattern": "preselection",
+     "score": 84
+    },
+    {
+     "pattern": "misdirection",
+     "score": 65
+    }
+   ],
+   "pct": 83,
+   "level": "HIGH"
+  }
+ ]
+}

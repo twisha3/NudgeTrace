@@ -1,0 +1,19 @@
+{
+  "raw": {
+    "ece": 0.147,
+    "mean_confidence": 0.789,
+    "accuracy": 0.935
+  },
+  "sigmoid": {
+    "ece": 0.21,
+    "mean_confidence": 0.715,
+    "accuracy": 0.925
+  },
+  "isotonic": {
+    "ece": 0.107,
+    "mean_confidence": 0.812,
+    "accuracy": 0.914
+  },
+  "n": 186,
+  "note": "text-only NLP branch, site-separated folds; the fused engine confidence (Eq. 1) was not calibrated"
+}

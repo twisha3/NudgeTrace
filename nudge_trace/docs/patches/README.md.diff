@@ -1,0 +1,19 @@
+--- a/README.md
++++ b/README.md
+@@ -149,3 +149,16 @@
+   - Awareness Tool: This project is intended as a consumer awareness aid and
+     educational tool. Findings do not constitute formal legal determinations.
+ 
++---
++
++## v1.1 additions (consent, live mode, extra rules, local report)
++
++Additive only; see `docs/NUDGE_TRACE_PLAN.md` for the full design, test checklist and known limitations.
++
++- **First-use consent card + Terms page** (`consent.js`, `terms.html`). Scanning stays disabled until the current terms version is accepted.
++- **Live mode (opt-in, per site)**: open the panel -> *Live mode* link -> Settings -> turn on for the site. Still needs `python nudge_trace_demo.py --serve`.
++- **3 extra detectors** in `nudge_trace_rules_extra.py` (Subscription Trap, Disguised Advertisement, Unverifiable Popularity Badge). Delete that file to return to the original 13 rules.
++- **My Shopping Report** (`report.html`): local history is OFF by default; export CSV/JSON; delete all data.
++- Do **not** run `--export-extension` after upgrading: it regenerates the v1.0 extension files and would overwrite v1.1.
++
++Tests: `node --test tests/*.test.js` and `python tests/test_extra_rules.py` (jsdom smoke tests: `tests/*_smoke.js`).

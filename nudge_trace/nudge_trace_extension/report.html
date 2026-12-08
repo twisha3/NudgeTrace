@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nudge Trace - My Shopping Report</title>
+<style>
+  :root{--fg:#101828;--muted:#475467;--line:#d0d5dd;--bg:#f9fafb;--card:#fff;--link:#1d4ed8}
+  @media (prefers-color-scheme:dark){:root{--fg:#f2f4f7;--muted:#b0b8c6;--line:#475467;--bg:#101828;--card:#182230;--link:#84adff}}
+  *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif}
+  main{max-width:980px;margin:0 auto;padding:24px 16px 64px}h1{font-size:26px;margin:0}h2{font-size:18px;margin:0 0 10px}
+  .sub{color:var(--muted);margin:4px 0 16px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:14px}.kpi{font-size:28px;font-weight:800}.kpi small{font-size:12px;font-weight:500;color:var(--muted)}
+  table{border-collapse:collapse;width:100%;font-size:14px}th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line)}th{font-weight:700}.num{text-align:right}
+  button,a.btn{border-radius:8px;padding:7px 12px;font-weight:600;cursor:pointer;border:1px solid #d0d5dd;background:var(--card);color:var(--fg);font-family:inherit;text-decoration:none;display:inline-block;font-size:14px}button:hover,a.btn:hover{background:var(--bg)}
+  button.danger{border-color:#b42318;color:#b42318}button.solid{background:#1d4ed8;color:#fff;border-color:#1d4ed8}button.solid:hover{background:#1e40af}button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #2563eb;outline-offset:2px}
+  .note{color:var(--muted);font-size:13.5px}a{color:var(--link)}.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}canvas{max-height:260px}
+  #empty{display:none}.pill{display:inline-block;padding:1px 8px;border-radius:999px;border:1px solid var(--line);font-size:12.5px;color:var(--muted)}
+  dialog{border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--fg);max-width:560px}pre{white-space:pre-wrap;font-size:11.5px;max-height:240px;overflow:auto;background:var(--bg);padding:8px;border-radius:8px}
+  .jump{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 14px}.jump a{border:1px solid var(--line);border-radius:999px;padding:5px 12px;background:var(--card);text-decoration:none;font-weight:600;font-size:13.5px}
+  h2.sec{font-size:20px;margin:26px 0 6px}h2.sec small,.card h2 small{font-weight:500;color:var(--muted);font-size:13.5px}h4{margin:14px 0 6px;font-size:15px}
+  .sites{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}.site{border:1px solid var(--line);border-radius:10px;padding:12px 14px;background:var(--bg)}.site h4{margin:0 0 6px;font-size:16px;overflow-wrap:anywhere}
+  .site dl{margin:0 0 10px}.site dt{font-size:12.5px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.03em;margin-top:8px}.site dd{margin:2px 0 0}
+  .badge{display:inline-block;padding:1px 8px;border-radius:999px;font-size:12px;font-weight:700;border:1px solid;white-space:nowrap}
+  .b-m{color:#0b4f8a;background:#eaf3fc;border-color:#9cc4ea}.b-e{color:#05603a;background:#ecfdf3;border-color:#85d7ae}.b-s{color:#8a4b00;background:#fff4e0;border-color:#f0c070}.b-d{color:#444;background:#f2f4f7;border-color:#c4cad4}
+  @media (prefers-color-scheme:dark){.b-m{color:#9ccbf5;background:#0e2a44;border-color:#2c5f8f}.b-e{color:#75e0a7;background:#0b2e1d;border-color:#1f6b46}.b-s{color:#ffd08a;background:#3a2500;border-color:#8a5a10}.b-d{color:#d0d5dd;background:#1d2939;border-color:#475467}}
+  .kp .kpi{font-size:22px;overflow-wrap:anywhere}.legend{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+  form#add-form{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;align-items:end}form#add-form label{display:block;font-weight:600;font-size:13.5px;margin-bottom:3px}form#add-form .wide{grid-column:1/-1}
+  input,select{width:100%;padding:8px 10px;font-size:14.5px;border:1px solid #98a2b3;border-radius:8px;background:var(--bg);color:var(--fg);font-family:inherit}input[type=checkbox]{width:auto}
+  .mmsg{margin:8px 0 0;font-weight:600;min-height:1.4em}.mmsg.ok{color:#067647}.mmsg.bad{color:#b42318}@media (prefers-color-scheme:dark){.mmsg.ok{color:#75e0a7}.mmsg.bad{color:#fda29b}}
+  .idbar{display:flex;gap:12px;flex-wrap:wrap;align-items:center;justify-content:space-between}.idbar label{font-weight:600}.idbar select{width:auto}
+</style></head><body><main>
+<h1>My Shopping Report</h1>
+<p class="sub">Built only from scans stored on this device. These are <b>indicators</b> from automated checks, not proof that any site did anything wrong, and they include false alarms. <a href="terms.html">Terms</a></p>
+
+<div class="card idbar"><div><b>Report for this browser</b><div class="note">No account or sign-in needed. Purchases are detected automatically; nothing has to be typed in.</div></div>
+  <div><label for="range">Period</label> <select id="range"><option value="1">Today</option><option value="7">Last 7 days</option><option value="30" selected>Last 30 days</option></select></div></div>
+<nav class="jump" aria-label="Jump to a section"><a href="#sec-sites">1. Individual websites</a><a href="#sec-time">2. Time spent</a><a href="#sec-exp">3. Expenses</a><a href="#sec-sav">4. Savings</a><a href="#sec-all">5. Overall summary</a><a href="#sec-dp">Dark-pattern findings</a></nav>
+
+<div class="card"><h2>How to read the numbers</h2><div class="legend"><span><span class="badge b-m">Measured by Nudge Trace</span> time counted by the extension</span><span><span class="badge b-m">Detected by Nudge Trace</span> read automatically from order pages</span><span><span class="badge b-e">Entered by you</span> amounts you typed in</span><span><span class="badge b-s">Your estimate</span> amounts you marked as an estimate</span><span><span class="badge b-d">Automated check</span> the dark-pattern detector&rsquo;s own score</span></div>
+<p class="note">Expenses and savings are read automatically from order-confirmation pages, only on sites where Nudge Trace is running (pages you scanned, or sites with live mode on). If a page does not show a readable total, nothing is recorded and the report says so. Detected, entered and estimated amounts are never added together.</p></div>
+
+<div class="card" id="time-card"><h2>Time tracking</h2><div id="time-status"></div><div class="mmsg" id="t-msg" role="status" aria-live="polite"></div></div>
+
+<h2 class="sec" id="sec-sites">1. Individual website report</h2>
+<div class="card"><h2>Add an expense or a saving <small>(optional: only for purchases that were not detected)</small></h2>
+<form id="add-form" aria-label="Add an expense or saving">
+  <div><label for="f-domain">Website</label><input id="f-domain" list="domains" placeholder="example.com" autocomplete="off" required><datalist id="domains"></datalist></div>
+  <div><label for="f-kind">Type</label><select id="f-kind"><option value="expense">Expense</option><option value="saving">Saving</option></select></div>
+  <div><label for="f-amount">Amount</label><input id="f-amount" inputmode="decimal" placeholder="0.00" autocomplete="off" required></div>
+  <div><label for="f-cur">Currency</label><select id="f-cur"><option value="INR">&#8377; INR</option><option value="USD">$ USD</option><option value="EUR">&euro; EUR</option><option value="GBP">&pound; GBP</option></select></div>
+  <div><label for="f-date">Date</label><input id="f-date" type="date" required></div>
+  <div><label for="f-note">Note (optional)</label><input id="f-note" maxlength="120" autocomplete="off"></div>
+  <div class="wide"><label style="font-weight:500"><input type="checkbox" id="f-est"> This amount is an estimate, not an exact figure</label></div>
+  <div class="wide"><button class="solid" type="submit">Save entry</button></div>
+</form><div class="mmsg" id="add-msg" role="status" aria-live="polite"></div></div>
+<div id="b-sites" class="card"></div>
+
+<h2 class="sec" id="sec-time">2. Time spent per website</h2><div class="card" id="b-time"></div>
+<h2 class="sec" id="sec-exp">3. Expenses per website</h2><div class="card" id="b-exp"></div>
+<h2 class="sec" id="sec-sav">4. Savings per website</h2><div class="card" id="b-sav"></div>
+<h2 class="sec" id="sec-all">5. Overall summary of all websites</h2><div id="b-all"></div>
+
+<h2 class="sec" id="sec-dp">Dark-pattern findings <small>(scans stored on this device)</small></h2>
+
+<div id="empty" class="card"><h2>No history yet</h2><span id="empty-flag"></span><p>Local history is switched off by default. Turn it on in <a href="settings.html">Settings</a>, then scan or shop with live mode; this page fills in as scans are saved on this device.</p></div>
+
+<div id="content">
+  <div class="grid">
+    <div class="card"><div class="kpi" id="k-tactics">-</div><div>Possible pressure tactics faced this week <span class="pill" id="k-delta"></span></div><div class="note">Distinct site + pattern + day with a MEDIUM or HIGH flag. An estimate, not a count of proven tactics.</div></div>
+    <div class="card"><div class="kpi" id="k-scans">-</div><div>Scans stored <span class="note" id="k-sites"></span></div><div class="note" id="k-range"></div></div>
+  </div>
+  <div class="grid">
+    <div class="card"><h2>Sites by dark-pattern score</h2><canvas id="c-sites" role="img" aria-label="Bar chart of sites by dark-pattern score"></canvas><div class="note">Score 0-100 combines how often and how strongly patterns were flagged. Sites with fewer than 3 scans are shown lightly: too little data.</div></div>
+    <div class="card"><h2>Most common patterns</h2><canvas id="c-patterns" role="img" aria-label="Bar chart of most common flagged patterns"></canvas></div>
+  </div>
+  <div class="card"><h2>Trend: average page risk by week</h2><canvas id="c-trend" role="img" aria-label="Line chart of average risk by week"></canvas></div>
+  <div class="card" id="track"><h2>Pattern tracking (last 30 days)</h2><p class="note">How long each possible pattern keeps appearing on a page. Persistence is evidence, not proof: a genuinely slow-selling item can say &ldquo;Only 2 left&rdquo; for a week. Nothing is hidden because it is new; records expire after 30 days.</p><div id="track-body"></div></div>
+  <div class="card"><h2>Per-site detail</h2><div style="overflow-x:auto"><table id="t-sites"><thead><tr><th>Site</th><th class="num">Scans</th><th class="num">Score</th><th class="num">Avg risk</th><th>Scans with a MEDIUM+ flag (95% range)</th></tr></thead><tbody></tbody></table></div></div>
+</div>
+
+<div class="card"><h2>Your data</h2>
+  <div class="row">
+    <button id="x-csv-scans">Export scans (CSV)</button><button id="x-csv-find">Export findings (CSV)</button><button id="x-json">Export everything (JSON)</button><button id="x-csv-buy">Export purchases (CSV)</button>
+    <button id="x-agg">Preview anonymised aggregate (opt-in)</button><button id="clear-tracking">Clear history</button><button class="danger" id="del">Delete all my data</button>
+  </div>
+  <p class="note" id="msg" role="status"></p>
+  <p class="note">Nothing is uploaded by Nudge Trace. The aggregate file is a format for research or consumer-watchdog use: sites with fewer than 5 scans and cells with fewer than 5 observations are removed, scores are rounded, time is reduced to a week, and there is no user id. If you choose to share it, that is your decision.</p>
+</div>
+<dialog id="dlg"><h2>Anonymised aggregate - preview</h2><p class="note">This is exactly what would be written to a file. Nothing is sent anywhere.</p><pre id="agg"></pre><div class="row"><button id="agg-save">Save file</button><button id="agg-close">Close</button></div></dialog>
+</main>
+<script src="nt_shared.js"></script><script src="history_core.js"></script><script src="vendor/chart.umd.js"></script><script src="eventlog.js"></script><script src="analytics.js"></script><script src="finance_core.js"></script><script src="report_money.js"></script><script src="report.js"></script>
+</body></html>

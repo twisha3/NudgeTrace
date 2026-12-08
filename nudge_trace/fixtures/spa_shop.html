@@ -1,0 +1,31 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>SPA fixture - Nudge Trace live mode</title>
+<style>body{font-family:Arial;margin:0;color:#111}header{background:#111827;color:#fff;padding:12px 24px;display:flex;gap:20px}header a{color:#fff;cursor:pointer}
+main{padding:24px;max-width:720px}.strip{background:#fef3c7;color:#b91c1c;padding:10px;font-weight:bold}.price{font-size:26px;font-weight:bold}.mrp{color:#999;text-decoration:line-through;margin-left:8px}
+.off{background:#dcfce7;color:#166534;padding:3px 8px;border-radius:6px;font-weight:bold}.stock{color:#dc2626;font-weight:bold;margin:8px 0}button{padding:10px 16px;margin:6px 6px 6px 0;font-size:15px}.skip{font-size:10px;color:#c4c8d0;background:none;border:0}</style></head>
+<body><header><b>FixtureShop</b><a id="go-home">Home</a><a id="go-product">Product</a><a id="go-cart">Cart</a></header>
+<div class="strip">Flash sale ends in <span id="countdown">00:09:59</span> - hurry!</div>
+<main id="view"></main>
+<script>
+// Test page for live mode. Serve it:  python -m http.server 8000 --directory fixtures   then open http://localhost:8000/spa_shop.html
+// What to check (see docs/NUDGE_TRACE_PLAN.md, test checklist):
+//  - the countdown restarts at 09:59 on EVERY reload (never persisted) -> temporal "possible fake urgency" after 2+ reloads, >1 min apart
+//  - Product route: the discount claim (70% off, prices give 60%) and a LAZY "Only 2 left" banner 2.5 s after route change
+//  - Add to cart: price element changes 1,299 -> 1,499 after a click (price-change check)
+//  - routes use history.pushState (no page load): live mode must re-scan without a reload
+var left = 599; setInterval(function(){ left = Math.max(0,left-1); var m=Math.floor(left/60),s=left%60; document.getElementById('countdown').textContent='00:'+(m<10?'0':'')+m+':'+(s<10?'0':'')+s; },1000);
+var V = document.getElementById('view');
+function home(){ V.innerHTML='<h1>Welcome</h1><p>Browse today\'s deals.</p>'; }
+function product(){
+  V.innerHTML='<h1>Wireless Headphones</h1><div><span class="price" id="price">\u20b91,299</span><span class="mrp">\u20b93,249</span><span class="off">60% OFF</span></div>'
+   +'<div><span class="price">\u20b91,999</span><span class="mrp">\u20b94,999</span><span class="off">70% OFF</span></div><div id="slot"></div>'
+   +'<button id="add">Add to cart</button><button class="skip">No thanks, I hate saving money</button>';
+  setTimeout(function(){ var s=document.getElementById('slot'); if(s) s.innerHTML='<div class="stock">Only 2 left in stock!</div>'; },2500);
+  document.getElementById('add').onclick=function(){ setTimeout(function(){ var p=document.getElementById('price'); if(p) p.textContent='\u20b91,499'; },900); };
+}
+function cart(){ V.innerHTML='<h1>Cart</h1><p>Convenience fee will be added at final payment.</p><label><input type="checkbox" checked> Yes, add Plus membership</label>'; }
+var routes={'/home':home,'/product':product,'/cart':cart};
+function nav(p,push){ if(push) history.pushState({},'',p+location.search); (routes[p]||home)(); }
+['home','product','cart'].forEach(function(n){ document.getElementById('go-'+n).onclick=function(){ nav('/'+n,true); }; });
+window.addEventListener('popstate',function(){ nav(location.pathname,false); });
+nav(routes[location.pathname]?location.pathname:'/home',false);
+</script></body></html>

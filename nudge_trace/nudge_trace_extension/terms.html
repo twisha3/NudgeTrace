@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nudge Trace - Terms &amp; Disclaimers</title>
+<style>
+  :root { --fg:#101828; --muted:#667085; --line:#eaecf0; --bg:#f9fafb; --card:#ffffff; --link:#1d4ed8; --warnbg:#fffaeb; --warnbd:#fedf89; --warnfg:#93370d; }
+  @media (prefers-color-scheme: dark) {
+    :root { --fg:#f2f4f7; --muted:#98a2b3; --line:#344054; --bg:#101828; --card:#182230; --link:#84adff; --warnbg:#3b2a05; --warnbd:#7a5a10; --warnfg:#fedf89; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:15px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 24px 16px 64px; }
+  header { display:flex; align-items:center; gap:12px; margin-bottom: 8px; }
+  header svg { width:32px; height:32px; }
+  h1 { font-size: 24px; margin: 0; } h2 { font-size: 18px; margin: 32px 0 8px; padding-top: 8px; border-top: 1px solid var(--line); }
+  .meta { color: var(--muted); font-size: 14px; margin: 0 0 16px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 16px 20px; }
+  a { color: var(--link); }
+  .lawyer { background: var(--warnbg); border: 1px solid var(--warnbd); color: var(--warnfg); border-radius: 8px; padding: 8px 12px; margin: 10px 0; font-size: 14.5px; }
+  .lawyer b { text-transform: uppercase; letter-spacing: .03em; }
+  ul { padding-left: 20px; } li { margin: 4px 0; }
+  table { border-collapse: collapse; width: 100%; font-size: 14px; } th, td { text-align: left; border-bottom: 1px solid var(--line); padding: 6px 8px; vertical-align: top; }
+  .toc a { margin-right: 10px; white-space: nowrap; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5l-8-3z" fill="#2563eb"/><path d="M8.5 12.2l2.5 2.5 4.5-5" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <h1>Nudge Trace &ndash; Terms &amp; Disclaimers</h1>
+  </header>
+  <p class="meta">Version <span id="ver">-</span> &middot; Written in plain English on purpose. Please read it; it is short.</p>
+
+  <div class="lawyer" role="note"><b>Draft for legal review.</b> This text is a plain-English draft written by the project team, not by a lawyer.
+  Clauses marked <b>[LAWYER REVIEW]</b> must be checked by a qualified lawyer (ideally one familiar with Indian consumer and data protection law)
+  before any public release or Chrome Web Store listing. Remove this box once reviewed.</div>
+
+  <p class="toc"><a href="#s1">1 Purpose</a><a href="#s2">2 Not advice</a><a href="#s3">3 Accuracy</a><a href="#s4">4 No affiliation</a><a href="#s5">5 Trademarks</a><a href="#s6">6 Your data</a><a href="#s7">7 Your choices</a><a href="#s8">8 No warranty</a><a href="#s9">9 Changes</a><a href="#s10">10 Contact</a></p>
+
+  <div class="card">
+  <h2 id="s1">1. What Nudge Trace is for (purpose and scope)</h2>
+  <p>Nudge Trace helps you notice wording and page design that may be trying to rush, pressure or mislead you while you shop &ndash; for example a discount that does not add up, a countdown that may not be real, or a box that is already ticked for you. These are often called &ldquo;dark patterns&rdquo; or &ldquo;nudges&rdquo;.</p>
+  <p>It is an <b>awareness aid</b>. It points at things on a page and explains why they were pointed out. It does not stop a purchase, change a page, or decide whether anyone did anything wrong.</p>
+
+  <h2 id="s2">2. No legal or professional advice</h2>
+  <p>Nothing Nudge Trace shows is legal, financial, consumer-rights or any other professional advice. A flag means <i>a piece of a page looks like a known pattern</i>. It does <b>not</b> mean that a seller broke a law, rule or guideline, and it is not evidence that a court or regulator would accept. If you think you were treated unfairly, speak to a qualified adviser or a consumer helpline.</p>
+  <div class="lawyer"><b>[LAWYER REVIEW]</b> Confirm this disclaimer is sufficient for the intended jurisdictions, and whether any statement elsewhere in the product (for example pattern names such as &ldquo;Fake Discount&rdquo;) needs softer wording.</div>
+
+  <h2 id="s3">3. Accuracy and limits (it can be wrong both ways)</h2>
+  <ul>
+    <li><b>False alarms (false positives):</b> a genuine offer, real stock level or real deadline can be flagged because the page cannot prove it is real.</li>
+    <li><b>Misses (false negatives):</b> many patterns will not be found. &ldquo;Nothing found&rdquo; means <i>this scan found nothing</i> &ndash; not that the page is clean or fair.</li>
+    <li><b>Confidence and risk %</b> are the tool&rsquo;s own scores, produced by simple rules and a small text model. They are not a guaranteed probability and have not been independently validated.</li>
+    <li><b>Timers, stock counts and viewer counts</b> cannot be verified from the page, so they are always worded as &ldquo;possible&rdquo;.</li>
+    <li><b>Live mode</b> re-checks a page as it changes. A page can change faster or in ways the tool does not see, and the timer and price-change checks compare what the page showed at different moments; there are many innocent reasons for a change.</li>
+    <li>Pages are read as you see them (text, colours, sizes). Content in images, videos, closed shadow DOM, or other frames may not be read.</li>
+  </ul>
+
+  <h2 id="s4">4. No affiliation or endorsement</h2>
+  <p>Nudge Trace is independent. It is not made, sponsored, approved or endorsed by any retailer, marketplace, travel or food-delivery service, regulator or government body. Seeing a site named in a result or report does not mean Nudge Trace or its authors judge that business to be good or bad.</p>
+
+  <h2 id="s5">5. Third-party names and trademarks</h2>
+  <p>Any company, product or website names that appear (for example in examples, screenshots or your own reports) belong to their owners and are used only to identify them. This extension includes the open-source <i>Chart.js</i> library (MIT licence, &copy; Chart.js contributors), stored inside the extension.</p>
+  <div class="lawyer"><b>[LAWYER REVIEW]</b> If marketing material or the store listing will name specific retailers, check trademark and fair-use rules for each jurisdiction.</div>
+
+  <h2 id="s6">6. Your data and privacy</h2>
+  <table>
+    <tr><th style="width:28%">What</th><th>How it is handled</th></tr>
+    <tr><td><b>What is read</b></td><td>When you scan (or live mode is on for a site), visible text and basic look-and-feel of page elements (size, colour, whether something is ticked) are read in your browser. Password fields and payment/card fields are never read.</td></tr>
+    <tr><td><b>Where it is analysed</b></td><td>On your own computer. The extension passes that text to the Nudge Trace engine running on <code>127.0.0.1</code> (your machine). It is not sent to any other server, and there is no analytics, advertising or remote code.</td></tr>
+    <tr><td><b>What is stored on your device</b></td><td>(a) Your acceptance of these terms (yes/no, version, time). (b) Your settings, including which sites you turned live mode on for. (c) A short-lived memory of countdown timer values per website name (no page address, no page text), used only to notice timers that restart; it expires after 24 hours. (d) <i>Only if you switch it on:</i> a local history for &ldquo;My Shopping Report&rdquo; &ndash; time, website name and page path (without query string or fragment), pattern type, scores and tool version, plus a per-page tracking record (how many visits and days a pattern was seen, the numbers in the claim such as the stock count, and any claim check result). It does not include page text unless you separately switch that on. All of this is deleted automatically 30 days after it was recorded, and you can clear it at any time. If notifications are on, the browser shows a local notice when a tracked pattern persists, changes, appears or disappears.</td></tr>
+    <tr><td><b>Time and money (versions 1.3 and 1.4)</b></td><td>(a) <i>Time per website, only if you switch it on:</i> the website name (no page address or title) and the seconds it was your active tab while you were at the computer; the browser asks for the &ldquo;tabs&rdquo; permission when you turn it on; kept 30 days. (b) <i>Purchases, expenses and savings (version 1.4):</i> there is no account or sign-in. On an order-confirmation page, on a site where Nudge Trace is running (a page you scanned, or a site you turned live mode on for), Nudge Trace reads the visible text to find the order total and any discount or savings the page states, and saves only the website name, the amounts, the currency and the date, on this device. It does not read typed-in fields (so never card numbers or passwords), does not save page text, order numbers or items, skips private windows, and shows &ldquo;not available&rdquo; where a page does not state an amount. You can switch this off in Settings. You may also type amounts in yourself, labelled as entered or estimate. A detected order may also be labelled &ldquo;possible pressure&rdquo; (the same site showed an urgency or scarcity flag in the last 24 hours, if local history is on) or &ldquo;subscription / trial&rdquo; (the page mentioned one). These labels are indicators, not proof. An optional monthly budget you set is stored locally and triggers one notification. Detected, entered and estimated amounts are never added together. They are kept until you delete them.</td></tr>
+    <tr><td><b>What is never collected</b></td><td>Apart from the optional items in the row above: names, e-mail addresses, phone numbers, passwords, payment details, addresses, page addresses with query strings or fragments, search terms, or the content of your baskets or orders.</td></tr>
+    <tr><td><b>Export and delete</b></td><td>You can export your local history (CSV or JSON) and delete everything the extension stored, at any time, from the report page and settings. Nothing is uploaded by Nudge Trace. If you choose to share an export, that is your decision.</td></tr>
+  </table>
+  <div class="lawyer"><b>[LAWYER REVIEW]</b> Confirm this section against the Digital Personal Data Protection Act, 2023 and its rules, and the Chrome Web Store &ldquo;limited use&rdquo; / privacy-practice disclosures, as they apply once the product is distributed. (Verify with current official text.) Also confirm whether &ldquo;website name only&rdquo; history is treated as personal data in your context.</div>
+
+  <h2 id="s7">7. Your choices and responsibility</h2>
+  <p>You decide what to buy. Please check prices, totals, delivery, refund and cancellation terms yourself before you pay, whatever Nudge Trace does or does not show. You can pause live mode, turn it off for any site, decline these terms, or uninstall at any time.</p>
+
+  <h2 id="s8">8. No warranty; limit of liability</h2>
+  <p>Nudge Trace is provided &ldquo;as is&rdquo;, without promises that it will be accurate, complete, available, or suitable for any purpose. To the fullest extent the law allows, the authors are not responsible for losses or decisions that result from using, or relying on, the tool. Nothing here limits any right you have by law that cannot be limited.</p>
+  <div class="lawyer"><b>[LAWYER REVIEW]</b> Limitation-of-liability and &ldquo;as is&rdquo; wording is jurisdiction-specific and may be unenforceable against consumers in some places. Add the legal entity name, governing law and dispute forum here. <i>Placeholder: [ENTITY NAME], [GOVERNING LAW], [COURTS / FORUM].</i></div>
+
+  <h2 id="s9">9. Changes to these terms (versioning)</h2>
+  <p>These terms have a version (shown at the top). If they change in a way that matters, the version changes and Nudge Trace will show the short &ldquo;Before your first scan&rdquo; card again and will not scan until you accept the new version. Your acceptance is stored on your device with the version and the time.</p>
+
+  <h2 id="s10">10. Contact and feedback</h2>
+  <p>Questions, corrections or false-alarm reports: <b>[CONTACT E-MAIL / FORM &ndash; placeholder, to be added before release]</b>. When you write, please do not include personal or payment details.</p>
+  <p class="meta">Nudge Trace is a consumer-awareness project. It refers informally to categories used in public discussion of &ldquo;dark patterns&rdquo; (including India&rsquo;s 2023 CCPA guidelines) only to help you recognise them; it does not apply those rules to any business.</p>
+  </div>
+</main>
+<script src="nt_shared.js"></script>
+<script src="terms.js"></script>
+</body>
+</html>

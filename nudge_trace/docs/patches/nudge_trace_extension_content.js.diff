@@ -1,0 +1,68 @@
+--- a/nudge_trace_extension/content.js
++++ b/nudge_trace_extension/content.js
+@@ -94,6 +94,7 @@
+ 
+   doScan().then(payload => {
+     renderPopup(payload);
++    if (window.__ntOnScan) window.__ntOnScan(payload, "manual");
+   }).catch(err => {
+     alert("Nudge Trace: Cannot connect to backend server.\nMake sure 'python nudge_trace_demo.py --serve' is running.");
+   });
+@@ -203,6 +204,7 @@
+             </div>
+             <button class="x" id="nt-close">×</button>
+           </div>
++          ${window.__ntLiveStrip ? window.__ntLiveStrip() : ''}
+           <div class="scroll">
+             <div class="banner" style="background:${col.bg}; color:${col.fg}; border-color:${col.border}">${esc(banner)}</div>
+             <div class="chips">
+@@ -272,13 +274,16 @@
+                 <button class="btn dismiss" id="nt-dismiss">Dismiss</button>
+               </div>
+               <div class="note">Nudge Trace analyses webpage content and warns you about potentially manipulative interface patterns.</div>
++              <div class="note">Awareness aid, not a legal ruling. · <button type="button" id="nt-terms" style="background:none;border:0;padding:0;color:#1d4ed8;font:inherit;text-decoration:underline;cursor:pointer">Terms</button> · <button type="button" id="nt-live-link" style="background:none;border:0;padding:0;color:#1d4ed8;font:inherit;text-decoration:underline;cursor:pointer">Live mode</button> · <button type="button" id="nt-report-link" style="background:none;border:0;padding:0;color:#1d4ed8;font:inherit;text-decoration:underline;cursor:pointer">My report</button></div>
+             </div>
+           </div>
+         </div>
+         <button class="fab" id="nt-fab" style="display:${state.open ? 'none' : 'flex'}">${SHIELD}</button>
+       `;
+ 
++      const prevScroll = (root.querySelector(".scroll") || {}).scrollTop || 0;
+       root.innerHTML = h;
++      const sc = root.querySelector(".scroll"); if (sc && prevScroll) sc.scrollTop = prevScroll;
+ 
+       // Event Listeners
+       root.getElementById("nt-close").onclick = () => { state.open = false; render(); };
+@@ -297,12 +302,14 @@
+           CFG = newPayload;
+           state.scanning = false;
+           render();
++          if (window.__ntOnScan) window.__ntOnScan(newPayload, "manual");
+         });
+       };
+ 
+       root.querySelectorAll(".row").forEach(el => {
+         el.onclick = () => {
+-          const target = window.__ntEls[el.getAttribute("data-idx")];
++          const _i = el.getAttribute("data-idx");
++          const target = (window.__ntResolve && window.__ntResolve(_i)) || window.__ntEls[_i];
+           if (target) target.scrollIntoView({ behavior: "smooth", block: "center" });
+         };
+       });
+@@ -318,9 +325,15 @@
+           }
+         };
+       });
++
++      const _bind = (id, type) => { const b = root.getElementById(id); if (b) b.onclick = () => chrome.runtime.sendMessage({ type: type }); };
++      _bind("nt-terms", "nt-open-terms"); _bind("nt-live-link", "nt-open-settings"); _bind("nt-report-link", "nt-open-report");
++      if (window.__ntAfterRender) window.__ntAfterRender(root);
+     }
+ 
+     render();
++    window.__ntPanel = { setCfg: (c) => { CFG = c; render(); } };
+     document.documentElement.appendChild(host);
++    window.dispatchEvent(new Event("nt-panel-ready"));
+   }
+ })();
+\ No newline at end of file

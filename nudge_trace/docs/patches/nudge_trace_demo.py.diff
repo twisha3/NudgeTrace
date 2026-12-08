@@ -1,0 +1,15 @@
+--- a/nudge_trace_demo.py
++++ b/nudge_trace_demo.py
+@@ -310,6 +310,12 @@
+         "explain": "The option to say no is visually hidden or de-emphasised compared with the option the site wants.",
+     },
+ }
++# v1.1: optional extra rules (additive). Delete this block to return to the original 13 rules.
++try:
++    from nudge_trace_rules_extra import EXTRA_RULES
++    RULES.update(EXTRA_RULES)
++except ImportError:
++    pass
+ _RX = {k: [re.compile(p, re.I) for p in v["regex"]] for k, v in RULES.items()}
+ _RX_EXCLUDE = {k: [re.compile(p, re.I) for p in v.get("exclude", [])] for k, v in RULES.items()}
+ 

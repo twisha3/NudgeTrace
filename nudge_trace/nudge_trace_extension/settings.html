@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nudge Trace - Settings</title>
+<style>
+  :root{--fg:#101828;--muted:#475467;--line:#d0d5dd;--bg:#f9fafb;--card:#fff;--link:#1d4ed8}
+  @media (prefers-color-scheme:dark){:root{--fg:#f2f4f7;--muted:#b0b8c6;--line:#475467;--bg:#101828;--card:#182230;--link:#84adff}}
+  *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif}
+  main{max-width:680px;margin:0 auto;padding:24px 16px 64px}h1{font-size:26px;margin:0 0 16px}h2{font-size:18px;margin:0 0 8px}
+  section{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:0 0 14px}
+  p{margin:4px 0 8px;color:var(--muted)}a{color:var(--link)}
+  button{border-radius:8px;padding:7px 12px;font-weight:600;cursor:pointer;border:1px solid #d0d5dd;background:var(--card);color:var(--fg);font-family:inherit}
+  button.solid{background:#101010;color:#fff;border-color:#101010}button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #2563eb;outline-offset:2px}button:hover{background:var(--bg)}button.solid:hover{background:#000}
+  ul{list-style:none;margin:6px 0;padding:0}li{display:flex;justify-content:space-between;gap:8px;align-items:center;padding:6px 0;border-top:1px solid var(--line)}
+  label{display:flex;gap:8px;align-items:flex-start;margin:6px 0}.status{min-height:1.4em;color:var(--muted);font-size:14px}
+</style></head><body><main>
+<h1>Nudge Trace settings</h1>
+
+<section aria-labelledby="h-live"><h2 id="h-live">Live mode (per site)</h2>
+  <p>Live mode re-checks a page as it changes while you shop. It stays on this computer, runs only on sites you turn on, and needs the Nudge Trace engine running (<code>python nudge_trace_demo.py --serve</code>). The browser will ask you to allow access to each site.</p>
+  <div id="site-box" hidden><p>Site: <b id="site-name"></b></p><button class="solid" id="site-enable">Turn on live mode for this site</button></div>
+  <label><input type="checkbox" id="paused"> Pause live mode everywhere</label>
+  <p><b>Sites with live mode on</b></p><ul id="sites"></ul><div class="status" id="live-status" role="status"></div>
+</section>
+
+<section aria-labelledby="h-eng"><h2 id="h-eng">Local engine</h2>
+  <p>The engine only answers this extension and needs the <b>session token</b> printed in the terminal by <code>python nudge_trace_demo.py --serve</code> (a new one is made on every start).</p>
+  <label for="engineToken">Engine session token</label> <input id="engineToken" type="password" autocomplete="off" style="width:22em">
+  <button id="tokenSave">Save token</button> <span class="status" id="token-status" role="status"></span>
+</section>
+
+<section aria-labelledby="h-hist"><h2 id="h-hist">My Shopping Report history</h2>
+  <p>Off by default. If you turn it on, Nudge Trace keeps a local list of scans (time, website name and page path, pattern type, scores) and tracks each pattern over visits and days. Nothing is uploaded.</p>
+  <label><input type="checkbox" id="logHistory"> Keep a local history on this device</label>
+  <label><input type="checkbox" id="notify"> Notify me when a tracked pattern persists, changes, appears or disappears <span class="status">- needs history on; checked against your previous visit to the same page</span></label>
+  <label><input type="checkbox" id="logText"> Also keep short text snippets (up to 90 characters) <span class="status">- may contain page wording</span></label>
+  <p>Records are kept for <b>30 days</b> and then removed automatically. The page address is stored without its query string or fragment.</p>
+  <p><a href="report.html">Open My Shopping Report</a> &middot; <button id="clear-history">Clear history</button> <span class="status" id="hist-status" role="status"></span></p>
+</section>
+
+<section aria-labelledby="h-time"><h2 id="h-time">Time spent per website</h2>
+  <p>Off by default. If you turn it on, Nudge Trace counts the seconds each website is your active tab while you are at the computer, and saves only the website name and the time (never the page address or title) for 30 days. Your browser will ask to let Nudge Trace see the address of the active tab.</p>
+  <label><input type="checkbox" id="trackTime"> Track time spent on each website</label>
+  <p><a href="report.html#sec-time">Open time, expenses and savings report</a> <span class="status" id="time-status" role="status"></span></p>
+</section>
+
+<section aria-labelledby="h-buy"><h2 id="h-buy">Purchases, expenses and savings</h2>
+  <p>No account or sign-in is needed. When you open an order-confirmation page on a site where Nudge Trace is running (a page you scanned, or a site you turned live mode on for), it reads the order total and any discount the page shows and saves them on this device, per website. It reads visible page text only, never typed-in fields, and never saves the page text. Sites where Nudge Trace is not running cannot be read: the report shows &ldquo;not available&rdquo; for them.</p>
+  <label><input type="checkbox" id="autoPurchases"> Detect purchases automatically</label>
+  <p>Monthly budget (optional): you get one notification when detected and entered expenses for the month reach it.</p>
+  <label for="budgetAmt">Budget</label> <input id="budgetAmt" type="number" min="0" step="1" style="width:8em"> <select id="budgetCur"><option value="INR">&#8377; INR</option><option value="USD">$ USD</option><option value="EUR">&euro; EUR</option><option value="GBP">&pound; GBP</option></select>
+  <button id="budgetSave">Save budget</button> <span class="status" id="budget-status" role="status"></span>
+</section>
+
+<section aria-labelledby="h-terms"><h2 id="h-terms">Terms and consent</h2>
+  <p id="consent-line"></p><p><a href="terms.html">Terms &amp; Disclaimers</a></p>
+  <button id="withdraw">Withdraw consent (turns Nudge Trace off until you accept again)</button>
+</section>
+
+<section aria-labelledby="h-data"><h2 id="h-data">Stored timer memory</h2>
+  <p>Live mode remembers the last value of countdown timers per website name for up to 24 hours, to notice timers that restart.</p>
+  <button id="clear-timers">Clear timer memory</button> <span class="status" id="data-status" role="status"></span>
+</section>
+</main>
+<script src="nt_shared.js"></script><script src="finance_core.js"></script><script src="settings.js"></script></body></html>

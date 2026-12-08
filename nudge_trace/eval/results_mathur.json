@@ -1,0 +1,112 @@
+{
+  "dataset": "Mathur et al. 2019 (dark-patterns.csv)",
+  "rows_total": 1818,
+  "rows_mapped_unique": 1026,
+  "scored_classes": [
+    "confirmshaming",
+    "obstruction",
+    "scarcity",
+    "social_proof",
+    "urgency"
+  ],
+  "classes_below_minimum_not_scored": {
+    "forced_action": 4,
+    "drip_pricing": 3,
+    "sneaking": 9
+  },
+  "sample_per_class": {
+    "confirmshaming": 30,
+    "obstruction": 27,
+    "scarcity": 30,
+    "social_proof": 30,
+    "urgency": 30
+  },
+  "benign_examples": 39,
+  "seed": 7,
+  "A_zero_shot_builtin_model": {
+    "per_class": {
+      "confirmshaming": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 30
+      },
+      "obstruction": {
+        "precision": 0.962,
+        "recall": 0.926,
+        "f1": 0.943,
+        "support": 27
+      },
+      "scarcity": {
+        "precision": 0.875,
+        "recall": 0.933,
+        "f1": 0.903,
+        "support": 30
+      },
+      "social_proof": {
+        "precision": 0.8,
+        "recall": 0.933,
+        "f1": 0.862,
+        "support": 30
+      },
+      "urgency": {
+        "precision": 0.905,
+        "recall": 0.633,
+        "f1": 0.745,
+        "support": 30
+      },
+      "none": {
+        "precision": 0.943,
+        "recall": 0.846,
+        "f1": 0.892,
+        "support": 39
+      }
+    },
+    "macro_f1": 0.891,
+    "accuracy": 0.876
+  },
+  "B_site_separated_groupkfold": {
+    "folds": 5,
+    "sites": 180,
+    "per_class": {
+      "confirmshaming": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 30
+      },
+      "obstruction": {
+        "precision": 0.963,
+        "recall": 0.963,
+        "f1": 0.963,
+        "support": 27
+      },
+      "scarcity": {
+        "precision": 0.966,
+        "recall": 0.933,
+        "f1": 0.949,
+        "support": 30
+      },
+      "social_proof": {
+        "precision": 0.966,
+        "recall": 0.933,
+        "f1": 0.949,
+        "support": 30
+      },
+      "urgency": {
+        "precision": 0.906,
+        "recall": 0.967,
+        "f1": 0.935,
+        "support": 30
+      },
+      "none": {
+        "precision": 0.971,
+        "recall": 0.846,
+        "f1": 0.904,
+        "support": 39
+      }
+    },
+    "macro_f1": 0.95,
+    "accuracy": 0.935
+  }
+}

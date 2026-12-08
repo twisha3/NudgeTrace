@@ -1,0 +1,17 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>Extra-rule fixture</title>
+<style>body{font-family:Arial;background:#fff;color:#111} .badge{background:#fef3c7;color:#b91c1c;font-weight:bold;font-size:14px;padding:2px 6px}
+.tiny{font-size:9px;color:#c8ccd4} .fine{font-size:10px;color:#c4c8d0} .trial{font-size:11px;color:#b8bcc6}</style></head><body>
+<h1>Pick a plan</h1>
+<!-- should be flagged: subscription trap, de-emphasised, with a price -->
+<p class="trial">Free trial for 7 days, then &#8377;499 per month. Card details required. Cancel anytime in settings.</p>
+<!-- should NOT be flagged: clear, prominent, honest copy with no trial/auto-charge pattern -->
+<p style="font-size:18px;color:#111">Plan: &#8377;499 per month. Pay as you go. Cancel from the Account page.</p>
+<!-- should be flagged: camouflaged ad label -->
+<span class="tiny">Sponsored</span>
+<!-- should NOT be flagged: legible, normal-size label -->
+<span style="font-size:14px;color:#111">Sponsored</span>
+<!-- should be flagged (LOW): unverifiable badge -->
+<span class="badge">#1 Best Seller</span>
+<!-- should NOT be flagged: ordinary sentence -->
+<p style="font-size:16px">This is a well-reviewed seller of kitchenware.</p>
+</body></html>

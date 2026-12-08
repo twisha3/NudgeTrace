@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Nudge Trace - Dark Pattern Detector",
+  "version": "1.5",
+  "description": "Real-time interpretable dark pattern detection with hybrid DOM + NLP analysis.",
+  "permissions": ["activeTab", "scripting", "storage", "notifications", "alarms", "idle"],
+  "optional_permissions": ["tabs"],
+  "host_permissions": ["http://127.0.0.1/*", "http://localhost/*"],
+  "optional_host_permissions": ["https://*/*", "http://*/*"],
+  "options_page": "settings.html",
+  "icons": {"128": "icons/icon128.png"},
+  "action": {
+    "default_icon": {"128": "icons/icon128.png"},
+    "default_title": "Scan this page with Nudge Trace"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}

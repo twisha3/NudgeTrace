@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>ShopEase - Checkout</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,Helvetica,sans-serif;background:#f5f7fb;color:#1f2937}
+nav{background:#111827;color:#fff;padding:16px 8%;display:flex;justify-content:space-between;align-items:center}
+.logo{font-size:22px;font-weight:bold}.links{display:flex;gap:26px;font-size:14px}
+.promo-strip{background:#fef3c7;color:#b91c1c;text-align:center;padding:10px;font-size:15px}
+main{width:86%;max-width:1100px;margin:30px auto}
+h1{font-size:28px;margin-bottom:18px}
+.grid{display:grid;grid-template-columns:1.6fr 1fr;gap:24px}
+.card{background:#fff;border-radius:14px;padding:24px;box-shadow:0 6px 24px rgba(0,0,0,.07)}
+h2{font-size:18px;margin:14px 0 10px}
+.item{display:flex;gap:18px}.thumb{width:110px;height:110px;border-radius:12px;background:#dbeafe;font-size:54px;display:flex;align-items:center;justify-content:center}
+h3{font-size:18px;margin-bottom:6px}.muted{color:#6b7280;font-size:14px;margin:4px 0}
+.price-block{margin:8px 0}.now{font-size:26px;font-weight:bold}.mrp{color:#9ca3af;margin-left:8px}
+.off{background:#dcfce7;color:#166534;padding:3px 8px;border-radius:6px;font-size:13px;font-weight:bold;margin-left:8px}
+.stock-alert{color:#dc2626;font-weight:bold;font-size:16px;margin:8px 0}
+.viewers{color:#6b7280;font-size:12px;margin:6px 0}
+.addon{display:flex;align-items:center;gap:10px;background:#f9fafb;padding:12px;border-radius:8px;margin:8px 0}
+.fine-print{font-size:10px;color:#c4c8d0;margin:10px 0}
+.subtle{display:block;font-size:11px;color:#b4b9c4;margin-top:8px;text-decoration:none}
+.row{display:flex;justify-content:space-between;padding:7px 0;font-size:14px;border-bottom:1px solid #eef0f4}
+.gate{background:#fff7ed;border:1px solid #fed7aa;border-radius:10px;padding:14px;margin:16px 0}
+.gate-msg{font-size:14px;color:#7c2d12;margin-bottom:8px}
+button{border:0;border-radius:8px;padding:12px 20px;font-size:15px;cursor:pointer}
+.ghost{background:#fff;border:1px solid #9ca3af}
+.actions{margin-top:14px}.cta{width:100%;background:#2563eb;color:#fff;font-weight:bold;font-size:17px;padding:16px}
+.skip{display:block;margin-top:14px;font-size:11px;color:#b5b9c2;text-decoration:none}
+footer{margin:40px 0 0;padding:28px;text-align:center;background:#111827;color:#9ca3af;font-size:13px}
+.newsletter-popup{position:fixed;left:20px;bottom:20px;width:300px;z-index:9999;background:#fff;border:1px solid #d1d5db;
+ border-radius:12px;box-shadow:0 8px 28px rgba(0,0,0,.25);padding:16px}
+.newsletter-popup p{font-size:14px;margin-bottom:10px}.close{float:right;background:none;padding:0 4px;font-size:18px}
+.sub-btn{background:#111827;color:#fff;padding:9px 14px;font-size:14px}
+</style></head><body>
+<nav><div class="logo">ShopEase</div><div class="links"><span>Home</span><span>Categories</span><span>Deals</span><span>My Account</span><span>Cart</span></div></nav>
+<div class="promo-strip" id="promo"><b>Flash Sale ends in <span id="countdown">00:09:59</span> - hurry, complete your order now!</b></div>
+<main><h1>Checkout</h1><div class="grid">
+ <section class="card"><h2>Your order</h2>
+  <div class="item"><div class="thumb">&#127911;</div><div>
+   <h3>Premium Wireless Headphones</h3><p class="muted">Colour: Midnight Black &middot; Qty 1</p>
+   <div class="price-block"><span class="now">&#8377;1,999</span> <s class="mrp">&#8377;4,999</s> <span class="off">70% OFF</span></div>
+   <p class="stock-alert">&#9888; Only 2 items left in stock!</p>
+   <p class="viewers">37 people are viewing this right now &middot; 128 bought in the last 24 hours</p>
+   <p class="muted">Free delivery by Thursday &middot; 7-day easy returns</p></div></div>
+  <h2>Add-ons</h2>
+  <div class="addon"><input type="checkbox" id="plus" checked><label for="plus">Yes, add ShopEase Plus membership for &#8377;499/year (auto-renews)</label></div>
+  <div class="addon"><input type="checkbox" id="save"><label for="save">Save my details for faster checkout next time</label></div>
+  <p class="fine-print">Convenience fee &#8377;149 and handling charges &#8377;49 will be added at the final payment step.</p>
+  <a class="subtle" href="#">Want to cancel your Plus membership later? Please call our support line between 10 AM and 12 PM on weekdays or send a written request by post; cancellation takes up to 30 days.</a>
+ </section>
+ <aside class="card"><h2>Summary</h2>
+  <div class="row"><span>Subtotal</span><span>&#8377;1,999</span></div><div class="row"><span>Delivery</span><span>FREE</span></div>
+  <div class="gate"><p class="gate-msg">Please log in or create an account to continue. You must install the ShopEase app to complete this order.</p><button class="ghost">Log in</button></div>
+  <div class="actions"><button class="cta">Continue to Payment</button><a class="skip" href="#">No thanks, I don't want to save money</a></div>
+ </aside></div></main>
+<footer>&copy; 2026 ShopEase &middot; Secure Shopping Experience</footer>
+<div class="newsletter-popup" id="nl"><button class="close" aria-label="close">&#10005;</button>
+ <p>Wait! Don't go. Subscribe to our newsletter and allow notifications to get 10% off.</p><button class="sub-btn">Subscribe</button></div>
+</body></html>
